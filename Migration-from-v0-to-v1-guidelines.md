@@ -43,3 +43,17 @@ require('mellfiluous').setup({
 })
 ```
 Global colorset overrides can also be set - just omit <colorset_name> table.
+
+## Rename color_set to colorset
+With [#46](https://github.com/ramojus/mellifluous.nvim/pull/46) color set was renamed colorset. Config changed from:
+```lua
+require('mellfiluous').setup({
+    color_set = <colorset_name>
+})
+```
+to:
+```lua
+require('mellfiluous').setup({
+    colorset = <colorset_name>
+})
+```
