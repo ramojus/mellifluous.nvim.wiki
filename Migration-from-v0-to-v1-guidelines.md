@@ -42,3 +42,4 @@ require('mellfiluous').setup({
     }
 })
 ```
+Global colorset overrides can also be set - just omit <colorset_name> table.
