@@ -23,7 +23,7 @@ require('mellfiluous').setup({
     <colorset_name> = {
         color_overrides = {
             dark = {
-                bg = <bg_color> -- some colorset colors might depend on bg
+                bg = <bg_color>, -- some colorset colors might depend on bg
                 colors = function(colors)
                     return {
                         ... -- anything from colors can be used and custom shades can also be set here
@@ -31,7 +31,7 @@ require('mellfiluous').setup({
                 end,
             },
             light = {
-                bg = <bg_color>
+                bg = <bg_color>,
                 colors = function(colors)
                     return {
                         ...
