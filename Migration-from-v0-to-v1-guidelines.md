@@ -1,0 +1,44 @@
+This wiki page will be relevant when v1 is released, or for people with unstable config
+
+## Color overrides
+
+Color overrides changed from:
+```lua
+require('mellfiluous').setup({
+    <colorset_name> = {
+        color_overrides = {
+            dark = {
+                ...
+            },
+            light = {
+                ...
+            }
+        }
+    }
+})
+```
+to:
+```lua
+require('mellfiluous').setup({
+    <colorset_name> = {
+        color_overrides = {
+            dark = {
+                bg = <bg_color> -- some colorset colors might depend on bg
+                colors = function(colors)
+                    return {
+                        ... -- anything from colors can be used and custom shades can also be set here
+                    }
+                end,
+            },
+            light = {
+                bg = <bg_color>
+                colors = function(colors)
+                    return {
+                        ...
+                    }
+                end,
+            }
+        }
+    }
+})
+```
