@@ -2,7 +2,7 @@ This wiki page will be relevant when v1 is released, or for people with unstable
 
 ## Color overrides
 
-Color overrides changed from:
+With #45 color overrides changed from:
 ```lua
 require('mellfiluous').setup({
     <colorset_name> = {
