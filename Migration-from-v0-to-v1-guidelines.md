@@ -1,4 +1,4 @@
-This wiki page will be relevant when v1 is released, or for people with unstable config
+This wiki page will be relevant when v1 is released.
 
 ## Color overrides
 
