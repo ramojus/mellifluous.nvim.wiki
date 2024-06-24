@@ -1,6 +1,6 @@
 This wiki page will be relevant when v1 is released.
 
-## changes for `color_overrides` option
+## Changes for `color_overrides` option
 
 With [#45](https://github.com/ramojus/mellifluous.nvim/pull/45) color overrides changed from:
 ```lua
