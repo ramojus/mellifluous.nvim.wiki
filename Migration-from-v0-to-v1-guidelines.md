@@ -1,10 +1,10 @@
 This wiki page will be relevant when v1 is released.
 
-## Color overrides
+## changes for `color_overrides` option
 
 With [#45](https://github.com/ramojus/mellifluous.nvim/pull/45) color overrides changed from:
 ```lua
-require('mellfiluous').setup({
+require('mellifluous').setup({
     <colorset_name> = {
         color_overrides = {
             dark = {
@@ -19,7 +19,7 @@ require('mellfiluous').setup({
 ```
 to:
 ```lua
-require('mellfiluous').setup({
+require('mellifluous').setup({
     <colorset_name> = {
         color_overrides = {
             dark = {
@@ -44,16 +44,28 @@ require('mellfiluous').setup({
 ```
 Global colorset overrides can also be set - just omit <colorset_name> table.
 
-## Rename color_set to colorset
+## Rename of `color_set` to `colorset`
+
 With [#46](https://github.com/ramojus/mellifluous.nvim/pull/46) color set was renamed colorset. Config changed from:
 ```lua
-require('mellfiluous').setup({
+require('mellifluous').setup({
     color_set = <colorset_name>
 })
 ```
 to:
 ```lua
-require('mellfiluous').setup({
+require('mellifluous').setup({
     colorset = <colorset_name>
 })
+```
+
+## Removal of meliora module
+
+For people who have been using this colorscheme for a long time, config changed from:
+```lua
+require('meliora').setup({ ... })
+```
+to:
+```lua
+require('mellifluous').setup({ ... })
 ```
