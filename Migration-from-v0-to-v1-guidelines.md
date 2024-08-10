@@ -23,18 +23,22 @@ require('mellifluous').setup({
     <colorset_name> = {
         color_overrides = {
             dark = {
-                bg = <bg_color>, -- some colorset colors might depend on bg
+                bg = function(bg) -- some colorset colors might depend on bg
+                    return <new_bg>
+                end,
                 colors = function(colors)
                     return {
-                        ... -- anything from colors can be used and custom shades can also be set here
+                        <new_colors> -- check "Available colors" section in Readme for colors that can be used and overriden
                     }
                 end,
             },
             light = {
-                bg = <bg_color>,
+                bg = function(bg)
+                    return <new_bg>
+                end,
                 colors = function(colors)
                     return {
-                        ...
+                        <new_colors>
                     }
                 end,
             }
