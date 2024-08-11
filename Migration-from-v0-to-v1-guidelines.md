@@ -8,10 +8,10 @@ require('mellifluous').setup({
     <colorset_name> = {
         color_overrides = {
             dark = {
-                ...
+                <new_colors>
             },
             light = {
-                ...
+                <new_colors>
             }
         }
     }
