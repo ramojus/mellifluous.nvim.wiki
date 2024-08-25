@@ -73,3 +73,44 @@ to:
 ```lua
 require('mellifluous').setup({ ... })
 ```
+
+## Changes in config for styles
+
+With [#57](https://github.com/ramojus/mellifluous.nvim/pull/57) configurable styles changed from:
+```lua
+styles = {
+    comments = { italic = true },
+    conditionals = {},
+    folds = {},
+    loops = {},
+    functions = {},
+    keywords = {},
+    strings = {},
+    variables = {},
+    numbers = {},
+    booleans = {},
+    properties = {},
+    types = {},
+    operators = {},
+    markup = {
+        headings = { bold = true },
+    },
+},
+```
+to:
+```lua
+styles = {
+    main_keywords = {},
+    other_keywords = {},
+    types = {},
+    operators = {},
+    strings = {},
+    functions = {},
+    constants = {},
+    comments = { italic = true },
+    markup = {
+        headings = { bold = true },
+    },
+    folds = {},
+},
+```
