@@ -1,8 +1,7 @@
 This wiki page will be relevant when v1 is released.
 
-## Changes for `color_overrides` option
-
-With [#45](https://github.com/ramojus/mellifluous.nvim/pull/45) color overrides changed from:
+## Changes for `color_overrides` option ([#45](https://github.com/ramojus/mellifluous.nvim/pull/45))
+`color_overrides` changed from:
 ```lua
 require('mellifluous').setup({
     <colorset_name> = {
@@ -17,7 +16,7 @@ require('mellifluous').setup({
     }
 })
 ```
-to:
+To:
 ```lua
 require('mellifluous').setup({
     <colorset_name> = {
@@ -48,24 +47,24 @@ require('mellifluous').setup({
 ```
 Global colorset overrides can also be set - just omit <colorset_name> table.
 
-## Rename of `color_set` to `colorset`
+## Rename of `color_set` to `colorset` ([#46](https://github.com/ramojus/mellifluous.nvim/pull/46))
 
-With [#46](https://github.com/ramojus/mellifluous.nvim/pull/46) color set was renamed colorset. Config changed from:
+Color set was renamed colorset. Config changed from:
 ```lua
 require('mellifluous').setup({
     color_set = <colorset_name>
 })
 ```
-to:
+To:
 ```lua
 require('mellifluous').setup({
     colorset = <colorset_name>
 })
 ```
 
-## Changes in config for styles
+## Changes in config for styles ([#57](https://github.com/ramojus/mellifluous.nvim/pull/57))
 
-With [#57](https://github.com/ramojus/mellifluous.nvim/pull/57) configurable styles changed from:
+Configurable styles changed from:
 ```lua
 require('mellifluous').setup({
     styles = {
@@ -109,7 +108,7 @@ require('mellifluous').setup({
 })
 ```
 
-## Removal of `bg_contrast` option for mellifluous [#60](https://github.com/ramojus/mellifluous.nvim/pull/60)
+## Removal of `bg_contrast` option for mellifluous colorset ([#60](https://github.com/ramojus/mellifluous.nvim/pull/60))
 This was done in favor of using the new color overrides that allow overriding background before the shades are applied.
 
 From:
@@ -146,20 +145,18 @@ require('mellifluous').setup({
 
 ## Removal of meliora module
 
-For people who have been using this colorscheme for a long time, config changed from:
+For long time users, config changed from:
 ```lua
 require('meliora').setup({ ... })
 ```
-to:
+To:
 ```lua
 require('mellifluous').setup({ ... })
 ```
 
-## Deprecation of `config.neutral` [#59](https://github.com/ramojus/mellifluous.nvim/pull/59)
+## Deprecation of `config.neutral` ([#59](https://github.com/ramojus/mellifluous.nvim/pull/59))
 
-Again, for long time users, global option `neutral` was deprecated, the equivalent option for specifically mellifluous colorset should be used.
-
-From:
+Again, for long time users, global option `neutral` was deprecated in favor of colorset specific config. Config changed from:
 ```lua
 require('mellifluous').setup({
     neutral = <true/false>
