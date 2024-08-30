@@ -88,7 +88,7 @@ require('mellifluous').setup({
 })
 
 ```
-to:
+To:
 ```lua
 require('mellifluous').setup({
     styles = {
@@ -109,9 +109,7 @@ require('mellifluous').setup({
 ```
 
 ## Removal of `bg_contrast` option for mellifluous colorset ([#60](https://github.com/ramojus/mellifluous.nvim/pull/60))
-This was done in favor of using the new color overrides that allow overriding background before the shades are applied.
-
-From:
+This was done in favor of using the new color overrides that allow overriding background before the shades are applied. Config changed from:
 ```lua
 require('mellifluous').setup({
     mellifluous = {
