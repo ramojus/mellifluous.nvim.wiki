@@ -63,6 +63,52 @@ require('mellifluous').setup({
 })
 ```
 
+## Changes in config for styles
+
+With [#57](https://github.com/ramojus/mellifluous.nvim/pull/57) configurable styles changed from:
+```lua
+require('mellifluous').setup({
+    styles = {
+        comments = { italic = true },
+        conditionals = {},
+        folds = {},
+        loops = {},
+        functions = {},
+        keywords = {},
+        strings = {},
+        variables = {},
+        numbers = {},
+        booleans = {},
+        properties = {},
+        types = {},
+        operators = {},
+        markup = {
+            headings = { bold = true },
+        },
+    },
+})
+
+```
+to:
+```lua
+require('mellifluous').setup({
+    styles = {
+        main_keywords = {},
+        other_keywords = {},
+        types = {},
+        operators = {},
+        strings = {},
+        functions = {},
+        constants = {},
+        comments = { italic = true },
+        markup = {
+            headings = { bold = true },
+        },
+        folds = {},
+    },
+})
+```
+
 ## Removal of meliora module
 
 For people who have been using this colorscheme for a long time, config changed from:
@@ -74,43 +120,21 @@ to:
 require('mellifluous').setup({ ... })
 ```
 
-## Changes in config for styles
+## Deprecation of `config.neutral` [#59](https://github.com/ramojus/mellifluous.nvim/pull/59)
 
-With [#57](https://github.com/ramojus/mellifluous.nvim/pull/57) configurable styles changed from:
+Again, for long time users, global option `neutral` was deprecated, the equivalent option for specifically mellifluous colorset should be used.
+
+From:
 ```lua
-styles = {
-    comments = { italic = true },
-    conditionals = {},
-    folds = {},
-    loops = {},
-    functions = {},
-    keywords = {},
-    strings = {},
-    variables = {},
-    numbers = {},
-    booleans = {},
-    properties = {},
-    types = {},
-    operators = {},
-    markup = {
-        headings = { bold = true },
-    },
-},
+require('mellifluous').setup({
+    neutral = <true/false>
+})
 ```
-to:
+To:
 ```lua
-styles = {
-    main_keywords = {},
-    other_keywords = {},
-    types = {},
-    operators = {},
-    strings = {},
-    functions = {},
-    constants = {},
-    comments = { italic = true },
-    markup = {
-        headings = { bold = true },
-    },
-    folds = {},
-},
+require('mellifluous').setup({
+    mellifluous = {
+        neutral = <true/false>
+    }
+})
 ```
