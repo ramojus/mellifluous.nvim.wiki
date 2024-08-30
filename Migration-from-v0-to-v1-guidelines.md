@@ -109,6 +109,41 @@ require('mellifluous').setup({
 })
 ```
 
+## Removal of `bg_contrast` option for mellifluous [#60](https://github.com/ramojus/mellifluous.nvim/pull/60)
+This was done in favor of using the new color overrides that allow overriding background before the shades are applied.
+
+From:
+```lua
+require('mellifluous').setup({
+    mellifluous = {
+        bg_contrast = <"medium"/"soft"/"hard">
+    },
+})
+```
+To:
+```lua
+require('mellifluous').setup({
+    mellifluous = {
+        color_overrides = {
+            dark = {
+                bg = function(bg)
+                    -- return bg:darkened(2) -- hard contrast
+                    -- return bg -- medium contrast
+                    -- return bg:lightened(2) -- soft contrast
+                end,
+            },
+            light = {
+                bg = function(bg)
+                    -- return bg:lightened(2) -- hard contrast
+                    -- return bg -- medium contrast
+                    -- return bg:darkened(2) -- soft contrast
+                end,
+            },
+        },
+    },
+})
+```
+
 ## Removal of meliora module
 
 For people who have been using this colorscheme for a long time, config changed from:
